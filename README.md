@@ -1,5 +1,5 @@
 <div align="center">
 
-# `From Bits to Systems'
+# From Bits to Systems
 
 </div>
