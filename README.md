@@ -1,10 +1,12 @@
 <div align="center">
 
 # From Bits to Systems
-
-
-
 Computer Science Student (L2) 19 rears old • Systems Programming • Native Apps • AI Foundations
+
+ Why I Share & Build Open Source
+
+I entered Computer Science with one clear passion: to be useful to people and the digital community. Every project here is shared to exchange real experience and demystify how technology works under the hood. Modern tech wasn't shaped by one person, but by countless contributions over decades—even Albert Einstein’s mass-energy equivalence (E=mc²) was a theoretical contribution that needed thousands of mathematicians, physicists, and engineers to become reality. No contribution is ever too small, and since I am always learning, your feedback and notes are always welcome!
+
 
 *Exploring how software works from CPU registers up to intelligent applications—and building open-source tools to empower fellow students.*
 
