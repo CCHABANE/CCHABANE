@@ -2,7 +2,9 @@
 
 # From Bits to Systems
 
-Computer Science Student (L2) • Systems Programming • Native Apps • AI Foundations
+
+
+Computer Science Student (L2) 19 rears old • Systems Programming • Native Apps • AI Foundations
 
 *Exploring how software works from CPU registers up to intelligent applications—and building open-source tools to empower fellow students.*
 
