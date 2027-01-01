@@ -1,7 +1,7 @@
 <div align="center">
 
 # From Bits to Systems
-Algerian Computer Science Student (L2) 19 rears old • Systems Programming • Native Apps • AI Foundations
+Algerian Computer Science Student (L2) 19 years old • Systems Programming • Native Apps • AI Foundations
 
  Why I Share & Build Open Source
 
